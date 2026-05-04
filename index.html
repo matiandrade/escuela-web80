@@ -1,75 +1,23 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <title>Escuela Primaria | Sonidos en Red</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+<section class="app" id="app">
+  <h2>Aplicación Musical Interactiva</h2>
+  <p>
+    Recurso complementario de uso domiciliario para practicar contenidos musicales trabajados en clase.
+  </p>
 
-<header class="header">
-  <h1>Escuela Primaria N°80</h1>
-  <p>Proyecto Sonidos en Red</p>
-</header>
-
-<nav class="nav">
-  <a href="#">Inicio</a>
-  <a href="#">Proyecto</a>
-  <a href="#">App</a>
-  <a href="#">Galería</a>
-  <a href="#">Contacto</a>
-</nav>
-
-  <section class="hero">
-  <div class="hero-container">
-    
-    <div class="hero-text">
-      <p class="subtitulo">COMUNIDAD EDUCATIVA Y MÚSICA</p>
-      <h2>Una escuela que aprende, crea y escucha en comunidad</h2>
-      <p>
-        Web institucional para acompañar la comunicación escolar y acercar a las familias el proyecto pedagógico musical Sonidos en Red.
-      </p>
-
-      <div class="botones">
-        <button class="btn-primary">Conocer el proyecto</button>
-        <button class="btn-secondary">Probar la app musical</button>
-      </div>
+  <div class="music-app">
+    <div class="pads">
+      <button class="pad" data-sound="do">DO</button>
+      <button class="pad" data-sound="re">RE</button>
+      <button class="pad" data-sound="mi">MI</button>
+      <button class="pad" data-sound="fa">FA</button>
+      <button class="pad" data-sound="sol">SOL</button>
+      <button class="pad" data-sound="la">LA</button>
     </div>
 
-    <div class="hero-card">
-      <p><strong>Escuela primaria</strong><br>Aprender con otros</p>
-      <p><strong>Música</strong><br>Cantar, tocar y escuchar</p>
-      <p><strong>Familias</strong><br>Acompañamiento cercano</p>
+    <div class="ritmo">
+      <h3>Patrón rítmico</h3>
+      <p id="pattern">Tocá los pads para crear una secuencia.</p>
+      <button id="clearPattern">Limpiar patrón</button>
     </div>
-
   </div>
 </section>
-
-<section class="proyecto">
-  <h2>Proyecto Sonidos en Red</h2>
-  <p>
-    Este proyecto integra la enseñanza musical con herramientas digitales.
-    La aplicación interactiva se utiliza desde el hogar como complemento pedagógico,
-    mientras que en clase se prioriza la experiencia musical directa.
-  </p>
-</section>
-
-<section class="app">
-  <h2>Aplicación Musical</h2>
-  <p>
-    Los estudiantes pueden practicar ritmo, escuchar sonidos e interactuar
-    con contenidos musicales desde sus hogares, reforzando lo trabajado en clase.
-  </p>
-</section>
-
-<footer class="footer">
-  <p>© 2026 Escuela Primaria N°80</p>
-</footer>
-
-</body>
-</html>git remote remove origin
-git remote add origin https://github.com/matiandrade/escuela-web80.git
-git branch -M main
-git add .
-git commit -m "Primera version web Escuela 80"
-git push -u origin main

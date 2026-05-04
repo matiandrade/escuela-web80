@@ -1,143 +1,41 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background: #f5f7fa;
-}
-
-/* HEADER */
-.header {
-  background: linear-gradient(90deg, #2c3e50, #4ca1af);
-  color: white;
-  text-align: center;
+.music-app {
+  max-width: 900px;
+  margin: 30px auto 0;
+  background: white;
   padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
 }
 
-/* NAV */
-.nav {
-  background: #34495e;
-  display: flex;
-  justify-content: center;
-  padding: 10px;
+.pads {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
 }
 
-.nav a {
-  color: white;
-  margin: 0 15px;
-  text-decoration: none;
+.pad {
+  padding: 25px;
+  font-size: 22px;
   font-weight: bold;
-}
-
-.nav a:hover {
-  color: #4ca1af;
-}
-
-/* SECCIONES */
-section {
-  padding: 40px;
-  text-align: center;
-}
-
-/* HERO */
-.hero {
-  background: #ecf0f1;
-}
-
-/* PROYECTO */
-.proyecto {
-  background: #ffffff;
-}
-
-/* APP */
-.app {
-  background: #ecf0f1;
-}
-
-/* FOOTER */
-.footer {
-  background: #2c3e50;
-  color: white;
-  text-align: center;
-  padding: 15px;
-}.hero {
-  background: #f4f6f4;
-  padding: 60px 20px;
-}
-
-..hero-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 40px;
-  max-width: 1100px;
-  margin: auto;
-  text-align: left;
-}
-
-.hero-text {
-  max-width: 600px;
-}.hero-text {
-  width: 60%;
-}
-
-.hero-card {
-  width: 35%;
-}.hero {
-  text-align: left;
-}
-
-.hero-text h2 {
-  font-size: 48px;
-  color: #2d3b35;
-  margin: 10px 0;
-}
-
-.subtitulo {
-  color: #5f6f65;
-  font-weight: bold;
-  letter-spacing: 1px;
-}
-
-.botones {
-  margin-top: 20px;
-}
-
-.btn-primary {
+  border: none;
+  border-radius: 14px;
   background: #2d6a4f;
   color: white;
-  padding: 12px 20px;
-  border: none;
-  border-radius: 8px;
-  margin-right: 10px;
   cursor: pointer;
 }
 
-.btn-secondary {
-  background: #d8e2dc;
-  padding: 12px 20px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
+.pad:hover {
+  transform: scale(1.04);
 }
 
-.hero-card {
-  background: white;
-  padding: 20px;
+.ritmo {
+  margin-top: 25px;
+}
+
+#clearPattern {
+  padding: 12px 18px;
+  border: none;
   border-radius: 10px;
-  width: 280px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-}.hero-container {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  max-width: 1200px;
-  margin: 0 auto;
-  gap: 60px;
-}
-
-.hero-text {
-  flex: 1;
-}
-
-.hero-card {
-  flex: 0 0 320px;
+  background: #d8e2dc;
+  cursor: pointer;
 }
