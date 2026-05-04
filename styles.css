@@ -662,3 +662,9 @@ h3 {
     min-height: 82px;
   }
 }
+.hero-subtitle {
+  font-size: 24px;
+  font-weight: 500;
+  margin-top: 10px;
+  color: #444;
+}
