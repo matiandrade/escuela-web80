@@ -1,23 +1,250 @@
-<section class="app" id="app">
-  <h2>Aplicación Musical Interactiva</h2>
-  <p>
-    Recurso complementario de uso domiciliario para practicar contenidos musicales trabajados en clase.
-  </p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EPP 80 | Sonidos en Red</title>
+  <meta name="description" content="Web institucional de la Escuela Primaria N°80 y el proyecto Sonidos en Red.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="index.html" aria-label="Inicio EPP 80">
+        <span class="brand-mark">SR</span>
+        <span>
+          <strong>EPP 80</strong>
+          <small>Sonidos en Red</small>
+        </span>
+      </a>
 
-  <div class="music-app">
-    <div class="pads">
-      <button class="pad" data-sound="do">DO</button>
-      <button class="pad" data-sound="re">RE</button>
-      <button class="pad" data-sound="mi">MI</button>
-      <button class="pad" data-sound="fa">FA</button>
-      <button class="pad" data-sound="sol">SOL</button>
-      <button class="pad" data-sound="la">LA</button>
-    </div>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-    <div class="ritmo">
-      <h3>Patrón rítmico</h3>
-      <p id="pattern">Tocá los pads para crear una secuencia.</p>
-      <button id="clearPattern">Limpiar patrón</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre">Sobre la escuela</a>
+        <a href="#sonidos">Sonidos en Red</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#novedades">Novedades</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav-app" href="app-musica.html">App musical</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Escuela Primaria N°80</p>
+          <h1>Una escuela que aprende, crea y escucha en comunidad</h1>
+          <p class="hero-text">
+            Un espacio institucional para compartir propuestas donde la música, la tecnología y la participación familiar
+            se encuentran para ampliar las formas de aprender.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#sonidos">Conocer el proyecto</a>
+            <a class="btn secondary" href="app-musica.html">Probar app musical</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Ideas principales">
+          <div class="idea">
+            <span>01</span>
+            <div>
+              <h3>Escuela</h3>
+              <p>Aprendizajes significativos con identidad institucional.</p>
+            </div>
+          </div>
+          <div class="idea">
+            <span>02</span>
+            <div>
+              <h3>Música</h3>
+              <p>Escucha, ritmo, creación y expresión para cada trayectoria.</p>
+            </div>
+          </div>
+          <div class="idea">
+            <span>03</span>
+            <div>
+              <h3>Familias</h3>
+              <p>Recursos claros para acompañar desde casa.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Sobre la escuela</p>
+          <h2>Una comunidad educativa que acompaña, enseña y proyecta</h2>
+        </div>
+        <div class="text-block">
+          <p>
+            La Escuela Primaria N°80 construye sus propuestas desde el trabajo compartido entre docentes,
+            estudiantes, equipos directivos y familias. Esta web reúne información institucional, recursos
+            digitales y actividades pensadas para fortalecer los aprendizajes.
+          </p>
+          <p>
+            El objetivo es ofrecer un espacio simple, accesible y actualizado, donde la comunidad pueda encontrar
+            materiales, novedades y experiencias escolares de manera clara.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" id="sonidos">
+      <div class="container feature">
+        <div class="feature-panel">
+          <p class="eyebrow">Proyecto institucional</p>
+          <h2>Sonidos en Red</h2>
+          <p>
+            Sonidos en Red propone vincular música, tecnología y comunidad a través de actividades de escucha,
+            producción sonora, exploración digital y práctica domiciliaria complementaria.
+          </p>
+          <a class="text-link" href="app-musica.html">Abrir la app musical</a>
+        </div>
+        <div class="feature-list">
+          <article>
+            <h3>Escuchar</h3>
+            <p>Reconocer sonidos, ritmos y melodías en experiencias cercanas.</p>
+          </article>
+          <article>
+            <h3>Crear</h3>
+            <p>Producir secuencias simples y compartir descubrimientos.</p>
+          </article>
+          <article>
+            <h3>Conectar</h3>
+            <p>Sumar a las familias como acompañantes del aprendizaje.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recursos">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Áreas y recursos digitales</p>
+          <h2>Espacios preparados para nuevas propuestas</h2>
+          <p>La estructura queda lista para incorporar futuras aplicaciones y materiales por materia.</p>
+        </div>
+
+        <div class="resource-grid">
+          <article class="resource-card">
+            <span class="resource-icon music">♪</span>
+            <h3>Música</h3>
+            <p>Prácticas de ritmo, escucha y secuencias sonoras.</p>
+            <a href="app-musica.html">Ir a la app musical</a>
+          </article>
+          <article class="resource-card">
+            <span class="resource-icon math">+</span>
+            <h3>Matemática</h3>
+            <p>Espacio preparado para desafíos, juegos y ejercicios interactivos.</p>
+            <a href="#" aria-disabled="true">Próximamente</a>
+          </article>
+          <article class="resource-card">
+            <span class="resource-icon bio">◎</span>
+            <h3>Biología</h3>
+            <p>Recursos futuros para explorar seres vivos, ambientes y cuidado.</p>
+            <a href="#" aria-disabled="true">Próximamente</a>
+          </article>
+          <article class="resource-card">
+            <span class="resource-icon lang">Aa</span>
+            <h3>Lengua</h3>
+            <p>Lectura, escritura y oralidad con materiales digitales editables.</p>
+            <a href="#" aria-disabled="true">Próximamente</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" id="novedades">
+      <div class="container">
+        <div class="section-heading left">
+          <p class="eyebrow">Novedades</p>
+          <h2>Noticias para editar desde HTML</h2>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <time datetime="2026-05-04">Mayo 2026</time>
+            <h3>Lanzamiento de Sonidos en Red</h3>
+            <p>Se presenta el espacio digital institucional para compartir actividades y recursos con la comunidad.</p>
+          </article>
+          <article class="news-card">
+            <time datetime="2026-05-04">Mayo 2026</time>
+            <h3>Prácticas musicales en casa</h3>
+            <p>Las familias podrán acompañar actividades complementarias mediante la app musical.</p>
+          </article>
+          <article class="news-card">
+            <time datetime="2026-05-04">Mayo 2026</time>
+            <h3>Nuevos recursos por area</h3>
+            <p>El sitio queda preparado para sumar materiales de matemática, biología, lengua y otras materias.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Galería</p>
+          <h2>Momentos, proyectos y producciones</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card">
+            <div class="gallery-visual visual-one"></div>
+            <h3>Aula y comunidad</h3>
+          </article>
+          <article class="gallery-card">
+            <div class="gallery-visual visual-two"></div>
+            <h3>Exploración musical</h3>
+          </article>
+          <article class="gallery-card">
+            <div class="gallery-visual visual-three"></div>
+            <h3>Recursos digitales</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="container contact-card">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>Escuela Primaria N°80</h2>
+          <p>
+            Para consultas institucionales, comunicarse por los canales oficiales de la escuela.
+            Este sitio puede actualizarse con teléfono, correo, dirección y horarios de atención.
+          </p>
+        </div>
+        <div class="contact-list">
+          <p><strong>Correo:</strong> escuela80@educacion.edu.ar</p>
+          <p><strong>Dirección:</strong> Completar dirección institucional</p>
+          <p><strong>Horario:</strong> Completar horario de atención</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>EPP 80 | Proyecto Sonidos en Red</p>
+      <p>Web institucional educativa</p>
     </div>
-  </div>
-</section>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

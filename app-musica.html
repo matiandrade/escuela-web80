@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Musical | EPP 80</title>
+  <meta name="description" content="Aplicación musical complementaria del proyecto Sonidos en Red.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="index.html" aria-label="Inicio EPP 80">
+        <span class="brand-mark">SR</span>
+        <span>
+          <strong>EPP 80</strong>
+          <small>Sonidos en Red</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#sobre">Sobre la escuela</a>
+        <a href="index.html#sonidos">Sonidos en Red</a>
+        <a href="index.html#recursos">Recursos</a>
+        <a href="index.html#novedades">Novedades</a>
+        <a href="index.html#galeria">Galería</a>
+        <a href="index.html#contacto">Contacto</a>
+        <a class="nav-app" href="app-musica.html">App musical</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="app-hero">
+      <div class="container app-layout">
+        <div class="app-intro">
+          <p class="eyebrow">Aplicación Musical Interactiva</p>
+          <h1>Practicar sonidos también puede sentirse como jugar</h1>
+          <p>
+            Esta app es un recurso complementario de uso domiciliario para practicar contenidos musicales trabajados
+            en clase. No se usará con celulares durante la clase presencial.
+          </p>
+          <div class="hero-actions">
+            <a class="btn secondary" href="index.html">Volver al inicio</a>
+          </div>
+        </div>
+
+        <section class="music-app" aria-label="App musical">
+          <div class="pads" id="pads">
+            <button class="pad note-do" type="button" data-note="DO" data-frequency="261.63">DO</button>
+            <button class="pad note-re" type="button" data-note="RE" data-frequency="293.66">RE</button>
+            <button class="pad note-mi" type="button" data-note="MI" data-frequency="329.63">MI</button>
+            <button class="pad note-fa" type="button" data-note="FA" data-frequency="349.23">FA</button>
+            <button class="pad note-sol" type="button" data-note="SOL" data-frequency="392.00">SOL</button>
+            <button class="pad note-la" type="button" data-note="LA" data-frequency="440.00">LA</button>
+            <button class="pad note-si" type="button" data-note="SI" data-frequency="493.88">SI</button>
+            <button class="pad note-do-high" type="button" data-note="DO" data-frequency="523.25">DO</button>
+          </div>
+
+          <div class="sequence-panel">
+            <div>
+              <h2>Secuencia tocada</h2>
+              <p id="pattern">Tocá los pads para crear una secuencia.</p>
+            </div>
+            <button class="btn clear-btn" type="button" id="clearPattern">Limpiar secuencia</button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>EPP 80 | Proyecto Sonidos en Red</p>
+      <p>Recurso complementario domiciliario</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

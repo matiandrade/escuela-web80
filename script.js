@@ -1,46 +1,85 @@
-const pads = document.querySelectorAll(".pad");
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("is-open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+const pads = document.querySelectorAll(".pad[data-frequency]");
 const patternText = document.getElementById("pattern");
 const clearButton = document.getElementById("clearPattern");
 
-let pattern = [];
+let sequence = [];
+let audioContext;
 
-const notes = {
-  do: 261.63,
-  re: 293.66,
-  mi: 329.63,
-  fa: 349.23,
-  sol: 392.00,
-  la: 440.00
-};
+function getAudioContext() {
+  if (!audioContext) {
+    audioContext = new (window.AudioContext || window.webkitAudioContext)();
+  }
+
+  if (audioContext.state === "suspended") {
+    audioContext.resume();
+  }
+
+  return audioContext;
+}
 
 function playTone(frequency) {
-  const audioContext = new (window.AudioContext || window.webkitAudioContext)();
-  const oscillator = audioContext.createOscillator();
-  const gain = audioContext.createGain();
+  const context = getAudioContext();
+  const oscillator = context.createOscillator();
+  const gain = context.createGain();
 
   oscillator.type = "sine";
-  oscillator.frequency.value = frequency;
+  oscillator.frequency.setValueAtTime(frequency, context.currentTime);
+
+  gain.gain.setValueAtTime(0.0001, context.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.28, context.currentTime + 0.02);
+  gain.gain.exponentialRampToValueAtTime(0.0001, context.currentTime + 0.55);
 
   oscillator.connect(gain);
-  gain.connect(audioContext.destination);
+  gain.connect(context.destination);
 
-  gain.gain.setValueAtTime(0.2, audioContext.currentTime);
-  gain.gain.exponentialRampToValueAtTime(0.001, audioContext.currentTime + 0.5);
+  oscillator.start(context.currentTime);
+  oscillator.stop(context.currentTime + 0.56);
+}
 
-  oscillator.start();
-  oscillator.stop(audioContext.currentTime + 0.5);
+function updateSequence() {
+  if (!patternText) return;
+
+  patternText.textContent = sequence.length
+    ? sequence.join(" - ")
+    : "Tocá los pads para crear una secuencia.";
 }
 
 pads.forEach((pad) => {
   pad.addEventListener("click", () => {
-    const sound = pad.dataset.sound;
-    pattern.push(sound.toUpperCase());
-    patternText.textContent = pattern.join(" - ");
-    playTone(notes[sound]);
+    const note = pad.dataset.note;
+    const frequency = Number(pad.dataset.frequency);
+
+    if (!note || !frequency) return;
+
+    sequence.push(note);
+    updateSequence();
+    playTone(frequency);
+
+    pad.classList.add("is-playing");
+    window.setTimeout(() => pad.classList.remove("is-playing"), 180);
   });
 });
 
-clearButton.addEventListener("click", () => {
-  pattern = [];
-  patternText.textContent = "Tocá los pads para crear una secuencia.";
-});
+if (clearButton) {
+  clearButton.addEventListener("click", () => {
+    sequence = [];
+    updateSequence();
+  });
+}
