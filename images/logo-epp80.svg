@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Escuela Primaria Provincial N°80</title>
+  <desc id="desc">Emblema circular de la Escuela Primaria Provincial N°80.</desc>
+  <defs>
+    <path id="topText" d="M 48 155 A 102 102 0 0 1 252 155" />
+    <path id="bottomText" d="M 252 170 A 102 102 0 0 1 48 170" />
+  </defs>
+
+  <circle cx="150" cy="150" r="145" fill="#ffffff" />
+  <circle cx="150" cy="150" r="140" fill="none" stroke="#2d318f" stroke-width="7" />
+  <circle cx="150" cy="150" r="112" fill="#2f3192" />
+
+  <path d="M43 153 C72 142 96 119 127 111 C154 104 181 86 211 92 C237 96 255 112 262 143 L262 228 L40 228 Z" fill="#f58220" />
+  <path d="M44 153 C75 151 102 143 132 143 C158 143 184 151 211 148 C232 146 248 142 262 141 L262 164 C231 166 206 171 178 166 C149 161 123 158 94 162 C73 165 58 165 44 164 Z" fill="#ffffff" />
+
+  <g stroke="#1f2d38" stroke-width="2" fill="#ffffff">
+    <rect x="62" y="150" width="46" height="19" />
+    <rect x="114" y="143" width="70" height="27" />
+    <rect x="191" y="151" width="48" height="18" />
+    <rect x="84" y="156" width="17" height="13" />
+    <rect x="146" y="151" width="18" height="19" />
+  </g>
+
+  <g fill="#1f2d38">
+    <rect x="67" y="155" width="6" height="5" />
+    <rect x="77" y="155" width="6" height="5" />
+    <rect x="119" y="151" width="6" height="6" />
+    <rect x="130" y="151" width="6" height="6" />
+    <rect x="170" y="151" width="6" height="6" />
+    <rect x="198" y="156" width="7" height="5" />
+    <rect x="209" y="156" width="7" height="5" />
+  </g>
+
+  <path d="M75 228 C98 207 125 205 150 226 C176 205 204 208 226 228" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+  <g fill="#ffffff" stroke="#9b7f57" stroke-width="1.5">
+    <ellipse cx="92" cy="214" rx="8" ry="4" transform="rotate(-35 92 214)" />
+    <ellipse cx="101" cy="211" rx="8" ry="4" transform="rotate(25 101 211)" />
+    <ellipse cx="138" cy="216" rx="9" ry="4" transform="rotate(-50 138 216)" />
+    <ellipse cx="149" cy="212" rx="9" ry="4" transform="rotate(35 149 212)" />
+    <ellipse cx="197" cy="214" rx="8" ry="4" transform="rotate(-30 197 214)" />
+    <ellipse cx="207" cy="210" rx="8" ry="4" transform="rotate(32 207 210)" />
+  </g>
+
+  <g fill="#2d318f" font-family="Arial, sans-serif" font-weight="800" letter-spacing="1.2">
+    <text font-size="16">
+      <textPath href="#topText" startOffset="50%" text-anchor="middle">ESCUELA PRIMARIA PROVINCIAL N°80</textPath>
+    </text>
+    <text font-size="13">
+      <textPath href="#bottomText" startOffset="50%" text-anchor="middle">"MARIA AVELLEIRA DE VILLANUSTRE"</textPath>
+    </text>
+  </g>
+</svg>
