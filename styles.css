@@ -663,8 +663,31 @@ h3 {
   }
 }
 .hero-subtitle {
-  font-size: 24px;
-  font-weight: 500;
-  margin-top: 10px;
-  color: #444;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  margin: 12px 0 18px;
+  color: #243f46;
+  font-weight: 600;
+}
+
+.hero-card .card-list {
+  display: grid;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.hero-card .card-list div {
+  border-top: 1px solid rgba(0,0,0,0.12);
+  padding-top: 14px;
+}
+
+.hero-card .card-list strong {
+  display: block;
+  color: #0b2f36;
+  margin-bottom: 4px;
+}
+
+.hero-card .card-list span {
+  color: #546b70;
+  font-size: 0.95rem;
 }
