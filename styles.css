@@ -10,6 +10,10 @@
   --blue-soft: #dceffa;
   --yellow: #f4c95d;
   --coral: #ef7b63;
+  --music-note-fa: #7a6fd1;
+  --music-note-sol: #d49a2a;
+  --music-note-la: #1f9aa0;
+  --music-note-si: #cf5f8a;
   --border: #d8e8e4;
   --shadow: 0 18px 45px rgba(35, 78, 88, 0.12);
   --radius: 22px;
@@ -534,19 +538,19 @@ h3 {
 }
 
 .note-fa {
-  background: #7a6fd1;
+  background: var(--music-note-fa);
 }
 
 .note-sol {
-  background: #d49a2a;
+  background: var(--music-note-sol);
 }
 
 .note-la {
-  background: #1f9aa0;
+  background: var(--music-note-la);
 }
 
 .note-si {
-  background: #cf5f8a;
+  background: var(--music-note-si);
 }
 
 .note-do-high {
@@ -697,4 +701,73 @@ h3 {
 .hero-card .card-list span {
   color: #546b70;
   font-size: 0.95rem;
+}
+.listening-activity {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 24px;
+  align-items: stretch;
+  margin-top: 32px;
+  padding: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: var(--shadow);
+}
+
+.activity-copy p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.activity-challenges {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.challenge-card {
+  display: grid;
+  gap: 8px;
+  min-height: 164px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--ink);
+  background: var(--surface-soft);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 12px 26px rgba(35, 78, 88, 0.08);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.challenge-card:hover,
+.challenge-card.is-playing {
+  transform: translateY(-2px);
+  border-color: rgba(47, 143, 115, 0.45);
+  box-shadow: 0 16px 30px rgba(35, 78, 88, 0.12);
+}
+
+.challenge-card span {
+  color: var(--green-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.challenge-card strong {
+  font-size: 1.15rem;
+}
+
+.challenge-card small {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 940px) {
+  .listening-activity,
+  .activity-challenges {
+    grid-template-columns: 1fr;
+  }
 }

@@ -65,7 +65,7 @@
             <button class="pad note-sol" type="button" data-note="SOL" data-frequency="392.00">SOL</button>
             <button class="pad note-la" type="button" data-note="LA" data-frequency="440.00">LA</button>
             <button class="pad note-si" type="button" data-note="SI" data-frequency="493.88">SI</button>
-            <button class="pad note-do-high" type="button" data-note="DO" data-frequency="523.25">DO</button>
+            <button class="pad note-do-high" type="button" data-note="DO" data-frequency="523.25" aria-label="Nota DO agudo">DO agudo</button>
           </div>
 
           <div class="sequence-panel">
@@ -77,6 +77,35 @@
           </div>
         </section>
       </div>
+
+      <section class="container listening-activity" aria-labelledby="listeningActivityTitle">
+        <div class="activity-copy">
+          <p class="eyebrow">Nueva actividad</p>
+          <h2 id="listeningActivityTitle">Escuchá, repetí y compará</h2>
+          <p>
+            Elegí una tarjeta, escuchá la secuencia y repetila con los pads de arriba. Después podés limpiar la
+            secuencia y probar otro desafío.
+          </p>
+        </div>
+
+        <div class="activity-challenges" aria-label="Desafíos de escucha">
+          <button class="challenge-card" type="button" data-melody="DO RE MI" aria-describedby="challengeOne">
+            <span>Desafío 1</span>
+            <strong>DO - RE - MI</strong>
+            <small id="challengeOne">Secuencia ascendente corta.</small>
+          </button>
+          <button class="challenge-card" type="button" data-melody="SOL MI DO" aria-describedby="challengeTwo">
+            <span>Desafío 2</span>
+            <strong>SOL - MI - DO</strong>
+            <small id="challengeTwo">Salto melódico para escuchar con atención.</small>
+          </button>
+          <button class="challenge-card" type="button" data-melody="DO MI SOL MI" aria-describedby="challengeThree">
+            <span>Desafío 3</span>
+            <strong>DO - MI - SOL - MI</strong>
+            <small id="challengeThree">Patrón de ida y vuelta.</small>
+          </button>
+        </div>
+      </section>
     </section>
   </main>
 

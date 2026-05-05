@@ -83,3 +83,35 @@ if (clearButton) {
     updateSequence();
   });
 }
+
+const challengeCards = document.querySelectorAll(".challenge-card[data-melody]");
+const noteFrequencies = Array.from(pads).reduce((notes, pad) => {
+  const note = pad.dataset.note;
+  const frequency = Number(pad.dataset.frequency);
+
+  if (note && frequency && !notes[note]) {
+    notes[note] = frequency;
+  }
+
+  return notes;
+}, {});
+
+function playMelody(notes) {
+  notes.forEach((note, index) => {
+    const frequency = noteFrequencies[note];
+    if (!frequency) return;
+
+    window.setTimeout(() => playTone(frequency), index * 620);
+  });
+}
+
+challengeCards.forEach((card) => {
+  card.addEventListener("click", () => {
+    const melody = card.dataset.melody?.split(" ").filter(Boolean) || [];
+    if (!melody.length) return;
+
+    playMelody(melody);
+    card.classList.add("is-playing");
+    window.setTimeout(() => card.classList.remove("is-playing"), melody.length * 620);
+  });
+});
