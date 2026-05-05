@@ -10,8 +10,9 @@
   --blue-soft: #dceffa;
   --yellow: #f4c95d;
   --coral: #ef7b63;
+  --music-note-mi: #c94f3a;
   --music-note-fa: #7a6fd1;
-  --music-note-sol: #d49a2a;
+  --music-note-sol: #9a6500;
   --music-note-la: #1f9aa0;
   --music-note-si: #cf5f8a;
   --border: #d8e8e4;
@@ -534,7 +535,7 @@ h3 {
 }
 
 .note-mi {
-  background: #ef7b63;
+  background: var(--music-note-mi);
 }
 
 .note-fa {
